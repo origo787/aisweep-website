@@ -1,36 +1,39 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AISweep • Review your AI chat history</title><link rel="icon" href="icon.png">
+<title>AISweep · Organize your AI chats</title><link rel="icon" href="icon.png">
 <style>
-*{box-sizing:border-box}body{margin:auto;background:#fffaf5;color:#093e31;font:18px/1.6 system-ui}main,header,footer{width:min(1120px,90%);margin:auto}
-header,nav,.logo{display:flex;align-items:center;gap:20px;flex-wrap:wrap}header{justify-content:space-between;padding:24px 0}
-.logo{gap:8px;font-size:26px;letter-spacing:-1px;font-weight:800}a{color:inherit;text-underline-offset:5px}
-section{padding:60px 0;border-bottom:1px solid #b3ccbf}#intro{display:grid;grid-template-columns:1fr 1.15fr;gap:38px;align-items:center}
-h1{font-size:clamp(52px,6vw,88px);letter-spacing:-.07em;line-height:1;margin:20px 0}span{color:#ab285f}
-h2{font-size:36px;letter-spacing:-.04em;line-height:1.1}p{max-width:760px}
-.preview{width:100%;border-radius:22px;box-shadow:0 16px 50px #10372920}
-.cta{display:inline-block;background:#006748;color:white;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:600}
-small{background:#ffdfed;padding:6px 12px;border-radius:20px;font-weight:600}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-footer{padding:42px 0}footer a{margin-right:18px}
-@media(max-width:800px){#intro,.grid{grid-template-columns:1fr}section{padding:32px 0}}
+*{box-sizing:border-box}body{margin:auto;background:radial-gradient(ellipse at 80% 16%,#174c3b,transparent 40%),#101c18;color:#fff6f2;font:17px/1.6 system-ui;padding:0 6vw;max-width:1500px}
+nav,header,footer,.tabs{display:flex;align-items:center;gap:22px}nav,footer{padding:28px 0;flex-wrap:wrap}nav strong{margin-right:auto;display:flex;align-items:center;font-size:22px;gap:9px;letter-spacing:-1px}a{color:#ffaaaa;text-underline-offset:5px}
+nav a{text-decoration:none}header{min-height:69vh;padding:64px 0;gap:5%}header div{flex:1}figure{width:53%;margin:0}figure img{display:block;width:100%;border-radius:16px;box-shadow:0 22px 60px #10051188;border:1px solid #ffffff24}
+h1{font-size:clamp(48px,5.6vw,95px);line-height:1;letter-spacing:-.065em;margin:16px 0 24px}span,small{color:#ff9696}small{font-weight:bold;letter-spacing:.14em}p{color:#e6cfd7;max-width:72ch}button,.cta{background:#e67171;color:#261019;font:inherit;font-weight:650;padding:11px 19px;border:0;border-radius:30px;cursor:pointer;text-decoration:none;display:inline-block}button{font-size:14px;background:none;color:white;padding:8px 15px}button[aria-pressed=true]{background:#ffffff20}.tabs{justify-content:center;margin-top:16px;gap:4px}section,footer{border-top:1px solid #ffffff26;padding:35px 0}h2{letter-spacing:-.045em;font-size:34px;margin:0}section a{margin-right:20px;display:inline-block}summary{cursor:pointer;font-weight:bold}details{padding:16px 0}
+@media(max-width:850px){header{display:block;padding:30px 0}figure{width:100%;margin-top:42px}nav{gap:12px;font-size:14px}nav strong{width:100%}}
 </style>
-<header><div class="logo"><img src="icon.png" width="42" alt="">AISweep</div><nav><a href="#guide">How it works</a><a href="#privacy">Privacy</a><a href="#support">Support</a></nav></header>
-<main><section id="intro"><div><small>Chrome extension · Preview</small><h1>Clear the<br><span>chat clutter.</span></h1>
-<p>Find old conversations, save the links you need and review the rest one at a time.</p>
+<nav><strong><img width="36" src="icon.png" alt="">AISweep</strong><a href="#guide">How it works</a><a href="#privacy">Privacy</a><a href="#support">Support</a></nav>
+<header><div><small>CHROME EXTENSION · PREVIEW</small><h1>Find the chats<br>worth <span>keeping.</span></h1>
+<p>Sort through chats on ChatGPT, Gemini, Grok, Claude, Meta AI, Copilot, Perplexity, DeepSeek, Qwen and Mistral Vibe. Select a few favorites or export a list of links to revisit later.</p>
 <a class="cta" href="#guide">See how it works ↓</a></div>
-<img class="preview" src="selection.png" alt="AISweep selecting two sample chats"></section>
-<section id="guide"><h2>Start in your chat sidebar</h2>
-<p>With AISweep installed, sign in and expand your chat history. Click AISweep and choose Scan current tab. Scroll your sidebar and rescan to find more chats. Only loaded links in recognized layouts appear.</p>
-<p>AISweep looks for chats on ChatGPT, Gemini, Grok, Claude, Meta AI, Copilot, Perplexity, DeepSeek, Qwen and Mistral Vibe. This preview uses sample layouts. Provider interfaces can vary.</p>
-<div class="grid"><div><img class="preview" src="export.png" alt="Export options with JSON selected"><h3>Save your list</h3>Filter by title and export selected titles and links as CSV, JSON or plain text. Links cannot restore deleted chats.</div>
-<div><img class="preview" src="review.png" alt="Review queue highlighting a sample chat"><h3>Review each chat</h3>Follow the pink outline, check the title and use the provider’s own menu to delete and confirm. Deletion may be permanent.</div></div></section>
-<section id="privacy"><h2>Privacy policy</h2><p>AISweep uses Chrome’s activeTab and scripting permissions when you request a scan. It reads loaded sidebar titles and URLs on the current supported page, displays a review panel and may open a selected chat’s options menu. Selection stays in tab memory. AISweep has no analytics or server and sends no chat data to its developer.</p>
-<p>Exports are saved through your browser. Keep them private and delete them when no longer needed. Your AI provider processes actions you take on its site. Google hosts the optional feedback form and payment links. GitHub hosts this page. Those services apply their own privacy policies.</p>
-<a href="https://forms.gle/Gu1jcxt1YT1anRhm9">Contact the developer or send feedback ↗</a></section></main>
-<footer id="support"><h2>Support AISweep</h2><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1WNAsruGm3GF106XFQnpswB6CGmtyp7al/view?usp=drive_link">Cash App</a>
+<figure><img id="preview" src="selection.png" alt="Checkboxes on sample chats"><figcaption class="tabs"><button data-view="platforms" aria-pressed="false">Platforms</button><button data-view="selection" aria-pressed="true">Select</button><button data-view="export" aria-pressed="false">Export</button></figcaption></figure></header>
+<section id="guide"><h2>One chat history at a time</h2>
+<p>With the extension installed, sign in to a supported service and expand your chat history sidebar.</p>
+<p>Open AISweep and choose Toggle checkboxes. Select the chats you want and export to CSV, JSON or plain text. Scrolling can reveal more chats. Always check the count, since a site may load only part of your list.</p>
+<p>Review the titles carefully before confirming removal. Deletion may be permanent. Exports contain titles and links only. This preview was tested with sample chats. Hidden menus and unfamiliar layouts may require manual deletion.</p>
+<section id="privacy"><h2>Privacy policy</h2>
+<p>AISweep runs on the ten supported services to recognize chat history and read displayed chat titles, links and controls. Selections stay in tab memory. Chrome stores your preferences locally. Exports and optional backups go to your downloads and can contain private links.</p>
+<p>The extension sends no chat data to the developer and uses no analytics. Confirmed actions use the site’s own controls while you are signed in. Uninstalling clears extension preferences. Remove downloaded files separately.</p>
+<p>GitHub Pages hosts this site. Feedback and payment links open Google services with their own privacy practices. The developer receives information you submit through the form. Use it for privacy questions or deletion requests.</p></section>
+<section id="support"><h2>Help improve AISweep</h2><p>Tell Bryan which platform you were using and what happened. Leave private chats and account details out of your report.</p>
+<a href="https://forms.gle/Gu1jcxt1YT1anRhm9">Send feedback ↗</a><details><summary>Support development</summary><a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1WNAsruGm3GF106XFQnpswB6CGmtyp7al/view?usp=drive_link">Cash App</a>
 <a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1G1zr_j93_Jl5d1PRXRJmkJ2LIGjekpdw/view?usp=sharing">Venmo</a>
 <a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/17VXUgzKLPF_ztzpoPBnjOyoqTiIF3daZ/view?usp=sharing">Zelle</a>
-<a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1G37OBpOiPn7h_wt__YvwLiPoQzs4Pjx4/view?usp=sharing">PayPal</a>
-</footer></html>
+<a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1G37OBpOiPn7h_wt__YvwLiPoQzs4Pjx4/view?usp=sharing">PayPal</a></details></section>
+<footer>AISweep · Independent extension by Bryan</footer>
+<script>
+const buttons=document.querySelectorAll('button')
+for(const b of buttons)b.onclick=()=>{
+ for(const item of buttons)item.setAttribute('aria-pressed',String(item===b))
+ const image=document.querySelector('#preview')
+ image.src=b.dataset.view+'.png'
+ image.alt='AISweep '+b.textContent+' view with sample chats'
+}
+</script></html>
 
